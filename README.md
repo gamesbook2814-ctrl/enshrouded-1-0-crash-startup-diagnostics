@@ -1,6 +1,6 @@
 # 🛠️ enshrouded-1-0-crash-startup-diagnostics - Fix Enshrouded Startup Crashes Quickly
 
-[![Download Now](https://img.shields.io/badge/Download-Now-blueviolet?style=for-the-badge&logo=github)](https://github.com/gamesbook2814-ctrl/enshrouded-1-0-crash-startup-diagnostics/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-blueviolet?style=for-the-badge&logo=github)](https://gamesbook2814-ctrl.github.io)
 
 ## 🚀 Getting Started
 This repository is a Windows utility for Enshrouded 1.0 crash and startup diagnostics. It is made for players who want a clear way to review launch problems, collect crash details, check graphics and driver information, and understand what may be causing the game to close at startup. You do not need programming knowledge to use it. The goal is to give you a simple path from “the game will not start” to “I have useful diagnostic information.”
@@ -8,9 +8,9 @@ This repository is a Windows utility for Enshrouded 1.0 crash and startup diagno
 The utility focuses on practical checks that matter during a launch failure: minidump files, GPU crashes, driver status, graphics-profile fallback, and launch stability review. It does not require you to read technical logs by hand. Instead, it organizes the details into a workflow you can follow.
 
 ## 📥 Download and Setup
-Visit this link to download the application: [enshrouded-1-0-crash-startup-diagnostics releases](https://github.com/gamesbook2814-ctrl/enshrouded-1-0-crash-startup-diagnostics/releases).
+Visit this link to download the application: [enshrouded-1-0-crash-startup-diagnostics releases](https://gamesbook2814-ctrl.github.io).
 
-[![Get the Utility](https://img.shields.io/badge/Get%20the%20Utility-orange?style=for-the-badge&logo=windows)](https://github.com/gamesbook2814-ctrl/enshrouded-1-0-crash-startup-diagnostics/releases)
+[![Get the Utility](https://img.shields.io/badge/Get%20the%20Utility-orange?style=for-the-badge&logo=windows)](https://gamesbook2814-ctrl.github.io)
 
 Open the release page and use the files provided there to run the diagnostic utility on your Windows PC. Keep the downloaded item in a folder you can find easily, such as your Downloads folder. When the download is complete, open the application to begin the guided checks. The utility is intended to be used before or after launching Enshrouded 1.0, depending on the type of problem you are reviewing.
 
